@@ -1,0 +1,65 @@
+1)Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas.
+Un monotributista con fe
+
+2)Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
+Ante el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba (CPCIPC) al ser el unico programador la obligacion de estar matriculado es total
+
+3)Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
+Multas y Sanciones Administrativas según lo establecido en la Ley 7642/87
+
+4)Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
+Al trabajar en una base de datos, el divulgarlos es un acto que no se puede tomar a la ligera dado sea el caso lo primero en realizarse seria el cortal de forma inmediata el acceso al sistema segundo Iniciar una denuncia penal por violación de la Ley de Protección de Datos Personales.
+Ley de Protección de Datos Personales (Ley N° 25.326): Establece sanciones para la divulgación no autorizada de datos personales.
+
+5)Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
+Demanda Civil: Presentar una demanda civil por violación de derechos de propiedad intelectual
+Ley de Propiedad Intelectual (Ley N° 11.723): Protege los derechos de autor sobre el software.
+
+6)Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
+En Argentina, la Ley de Protección de Datos Personales (Ley N° 25.326). Esta ley establece los principios y regulaciones para el tratamiento de datos personales y proporciona medidas de seguridad y protección de datos
+
+7) Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
+El instrumento legal al que se acude es el marco normativo laboral, el contrato de trabajo y la legislación laboral vigente en Argentina
+
+8)Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
+Es esencial abordar el reemplazo por otro proveedor con profesionalismo y ética en todas las interacciones y dialogar con el cliente si accede a compartir el porque reemplaza el sistema para mejorar en un futuro
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+Evidencia 3
+
+1)Enumerar los pasos para que el programa sea parte del Registro Nacional de software.
+* Primero para que el programa sea parte del Registro Nacional de software se necesita:
+* Comprobante de pago del trámite por depósito o transferencia bancaria de $ 2500 al Fondo Cooperador Ley 23.412 DNDA-CESSI (CUIT N° 30-65309254-3). CBU Nº: 0140019901401901247953 Banco de la Provincia de Buenos Aires, cta.cte. Nº: 12479/5.
+* Comprobante de pago de la tasa por depósito o transferencia bancaria de: 0,2 % del costo del ejemplar. Mínimo $ 4,11 al Fondo Nacional de las Artes; CUIT N°: 30-54667741-5; CBU N°: 0110599520000000547929 Banco Nación, cta.cte. N°: 547/92, Sucursal Plaza de Mayo.
+* Copia de la obra completa.
+* Datos de la obra a declarar:
+1. Autor y/o coordinador (si fuera obra colectiva).
+2. Breve descripción de la obra y calificación del software.
+3. Identificación del titular.
+* Datos a proporcionar de los autores:
+1. N° de CUIL/CUIT. En caso de ser extranjero: CDI/Pasaporte
+* Datos a proporcionar del editor:
+1.Nombre completo, N° de CUIL/CUIT. En caso de ser extranjero: CDI/pasaporte, nacionalidad, estado civil, e-mail, teléfono, domicilio y porcentaje de titularidad.
+
+2)Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software
+La Ley de Propiedad Intelectual en Argentina protege los derechos de autor sobre las obras creativas, incluyendo el software.
+
+3)Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
+Protección Internacional:
+* Convenio de Berna: Proporciona protección a las obras literarias y artísticas (incluyendo software) en todos los países miembros.
+* WIPO (World Intellectual Property Organization): La Organización Mundial de la Propiedad Intelectual puede ser un recurso para proteger y reclamar los derechos de propiedad intelectual a nivel internacional.
+* DMCA (Digital Millennium Copyright Act, USA): En Estados Unidos, se pueden realizar reclamos bajo esta ley para retirar contenido que infrinja derechos de autor en plataformas digitales.
+
+4)Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
+En el caso de que los datos de una base de datos sean adulterados de manera externa a nivel internacional, el Convenio de Budapest actuaría, si se detecta una adulteración de datos en una base de datos a nivel internacional, las autoridades competentes del país afectado podrían invocar las disposiciones del Convenio de Budapest para investigar el delito, recolectar evidencia y buscar la cooperación de otros países para identificar y enjuiciar a los responsables
+
+5)Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
+La implementación de políticas de privacidad y seguridad de la información, la designación de un responsable de protección de datos personales, la obtención del consentimiento de los titulares de los datos para su tratamiento, la adopción de medidas de seguridad para evitar el acceso no autorizado a los datos, y la notificación de cualquier incidente de seguridad que pueda afectar la privacidad de los datos personales.
+
+6)Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.
+la Agencia de Acceso a la Información Pública es el organismo en el que el usuario puede hacer denuncias y reclamos para proteger tus datos personales
+Para respaldarse juridicamente la empresa debe:  
+* Exhibir la información sobre tus derechos, también tienen que informar que la Agencia de Acceso a la Información Pública es el organismo en el que podés hacer denuncias y reclamos
+* Contar con políticas de privacidad claras y detalladas que cumplan con la legislación vigente
+* Documentación y Evidencia: Mantener documentación y evidencia de todas las acciones y procedimientos relacionados con el tratamiento de datos personales.
+* Procurar un mantenimiento constante para evitar filtraciones de datos
