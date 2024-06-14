@@ -29,58 +29,39 @@ Evidencia 3
 
 1)Enumerar los pasos para que el programa sea parte del Registro Nacional de software.
  Para que el programa sea parte del Registro Nacional se necesita:
-#+BEGIN_QUOTE
+
 Comprobante de pago del trámite por depósito o transferencia bancaria de $ 2500 al Fondo Cooperador Ley 23.412 DNDA-CESSI (CUIT N° 30-65309254-3). CBU Nº: 0140019901401901247953 Banco de la Provincia de Buenos Aires, cta.cte. Nº: 12479/5.
 
-#+END_QUOTE
-#+BEGIN_QUOTE
+
+
 Comprobante de pago de la tasa por depósito o transferencia bancaria de: 0,2 % del costo del ejemplar. Mínimo $ 4,11 al Fondo Nacional de las Artes; CUIT N°: 30-54667741-5; CBU N°: 0110599520000000547929 Banco Nación, cta.cte. N°: 547/92, Sucursal Plaza de Mayo.
 
-#+END_QUOTE
-#+BEGIN_QUOTE
 Copia de la obra completa.
 
-#+END_QUOTE
-#+BEGIN_QUOTE
 Datos de la obra a declarar:
 
-#+END_QUOTE
-#+BEGIN_QUOTE
 1. Autor y/o coordinador (si fuera obra colectiva).
 
-#+END_QUOTE
-#+BEGIN_QUOTE
 2. Breve descripción de la obra y calificación del software.
 
-#+END_QUOTE
-#+BEGIN_QUOTE
 3. Identificación del titular.
 
-#+END_QUOTE
-#+BEGIN_QUOTE
 * Datos a proporcionar de los autores:
 
-#+END_QUOTE
-#+BEGIN_QUOTE
 1. N° de CUIL/CUIT. En caso de ser extranjero: CDI/Pasaporte
 
-#+END_QUOTE
-#+BEGIN_QUOTE
-* Datos a proporcionar del editor:
+ Datos a proporcionar del editor:
 
-#+END_QUOTE
-#+BEGIN_QUOTE
-1.Nombre completo, N° de CUIL/CUIT. En caso de ser extranjero: CDI/pasaporte, nacionalidad, estado civil, e-mail, teléfono, domicilio y porcentaje de titularidad.
-#+END_QUOTE
+Nombre completo, N° de CUIL/CUIT. En caso de ser extranjero: CDI/pasaporte, nacionalidad, estado civil, e-mail, teléfono, domicilio y porcentaje de titularidad.
 
 2)Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software
 La Ley de Propiedad Intelectual en Argentina protege los derechos de autor sobre las obras creativas, incluyendo el software.
 
 3)Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
 Protección Internacional:
-* Convenio de Berna: Proporciona protección a las obras literarias y artísticas (incluyendo software) en todos los países miembros.
-* WIPO (World Intellectual Property Organization): La Organización Mundial de la Propiedad Intelectual puede ser un recurso para proteger y reclamar los derechos de propiedad intelectual a nivel internacional.
-* DMCA (Digital Millennium Copyright Act, USA): En Estados Unidos, se pueden realizar reclamos bajo esta ley para retirar contenido que infrinja derechos de autor en plataformas digitales.
+ Convenio de Berna: Proporciona protección a las obras literarias y artísticas (incluyendo software) en todos los países miembros.
+WIPO (World Intellectual Property Organization): La Organización Mundial de la Propiedad Intelectual puede ser un recurso para proteger y reclamar los derechos de propiedad intelectual a nivel internacional.
+ DMCA (Digital Millennium Copyright Act, USA): En Estados Unidos, se pueden realizar reclamos bajo esta ley para retirar contenido que infrinja derechos de autor en plataformas digitales.
 
 4)Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
 En el caso de que los datos de una base de datos sean adulterados de manera externa a nivel internacional, el Convenio de Budapest actuaría, si se detecta una adulteración de datos en una base de datos a nivel internacional, las autoridades competentes del país afectado podrían invocar las disposiciones del Convenio de Budapest para investigar el delito, recolectar evidencia y buscar la cooperación de otros países para identificar y enjuiciar a los responsables
@@ -91,7 +72,7 @@ La implementación de políticas de privacidad y seguridad de la información, l
 6)Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.
 la Agencia de Acceso a la Información Pública es el organismo en el que el usuario puede hacer denuncias y reclamos para proteger tus datos personales
 Para respaldarse juridicamente la empresa debe:  
-* Exhibir la información sobre tus derechos, también tienen que informar que la Agencia de Acceso a la Información Pública es el organismo en el que podés hacer denuncias y reclamos
-* Contar con políticas de privacidad claras y detalladas que cumplan con la legislación vigente
-* Documentación y Evidencia: Mantener documentación y evidencia de todas las acciones y procedimientos relacionados con el tratamiento de datos personales.
-* Procurar un mantenimiento constante para evitar filtraciones de datos
+ Exhibir la información sobre tus derechos, también tienen que informar que la Agencia de Acceso a la Información Pública es el organismo en el que podés hacer denuncias y reclamos
+ Contar con políticas de privacidad claras y detalladas que cumplan con la legislación vigente
+ Documentación y Evidencia: Mantener documentación y evidencia de todas las acciones y procedimientos relacionados con el tratamiento de datos personales.
+ Procurar un mantenimiento constante para evitar filtraciones de datos
