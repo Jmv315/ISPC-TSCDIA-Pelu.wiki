@@ -46,7 +46,7 @@ Datos de la obra a declarar:
 
 3. Identificación del titular.
 
-* Datos a proporcionar de los autores:
+ Datos a proporcionar de los autores:
 
 1. N° de CUIL/CUIT. En caso de ser extranjero: CDI/Pasaporte
 
