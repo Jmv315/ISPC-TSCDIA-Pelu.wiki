@@ -29,16 +29,50 @@ Evidencia 3
 
 1)Enumerar los pasos para que el programa sea parte del Registro Nacional de software.
  Para que el programa sea parte del Registro Nacional se necesita:
-* Comprobante de pago del trámite por depósito o transferencia bancaria de $ 2500 al Fondo Cooperador Ley 23.412 DNDA-CESSI (CUIT N° 30-65309254-3). CBU Nº: 0140019901401901247953 Banco de la Provincia de Buenos Aires, cta.cte. Nº: 12479/5.
-* Copia de la obra completa.
-* Datos de la obra a declarar:
+#+BEGIN_QUOTE
+Comprobante de pago del trámite por depósito o transferencia bancaria de $ 2500 al Fondo Cooperador Ley 23.412 DNDA-CESSI (CUIT N° 30-65309254-3). CBU Nº: 0140019901401901247953 Banco de la Provincia de Buenos Aires, cta.cte. Nº: 12479/5.
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+Comprobante de pago de la tasa por depósito o transferencia bancaria de: 0,2 % del costo del ejemplar. Mínimo $ 4,11 al Fondo Nacional de las Artes; CUIT N°: 30-54667741-5; CBU N°: 0110599520000000547929 Banco Nación, cta.cte. N°: 547/92, Sucursal Plaza de Mayo.
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+Copia de la obra completa.
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+Datos de la obra a declarar:
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 1. Autor y/o coordinador (si fuera obra colectiva).
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 2. Breve descripción de la obra y calificación del software.
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 3. Identificación del titular.
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 * Datos a proporcionar de los autores:
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 1. N° de CUIL/CUIT. En caso de ser extranjero: CDI/Pasaporte
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 * Datos a proporcionar del editor:
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 1.Nombre completo, N° de CUIL/CUIT. En caso de ser extranjero: CDI/pasaporte, nacionalidad, estado civil, e-mail, teléfono, domicilio y porcentaje de titularidad.
+#+END_QUOTE
+
 2)Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software
 La Ley de Propiedad Intelectual en Argentina protege los derechos de autor sobre las obras creativas, incluyendo el software.
 
